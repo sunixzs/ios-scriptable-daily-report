@@ -25,6 +25,16 @@ Get the weather, daylight hours and today's calendar in a single iMessage each m
 > 09:00–09:30 Team call  
 > 15:00–16:00 Piano lesson
 
+## Apps used
+
+| App Store | Role in Daily Report |
+| --- | --- |
+| [Scriptable](https://apps.apple.com/de/app/scriptable/id1405459188) | Runs the JavaScript, reads calendar events and formats the report. |
+| [Shortcuts](https://apps.apple.com/de/app/kurzbefehle/id915249334) | Schedules the morning run and passes weather data to Scriptable. |
+| [Weather](https://apps.apple.com/de/app/wetter/id1069513131) | Supplies current conditions, the daily forecast, sunrise and sunset. |
+| [Calendar](https://apps.apple.com/de/app/kalender/id1108185179) | Holds the all-day events and appointments included in the report. |
+| [Messages](https://apps.apple.com/de/app/nachrichten/id1146560473) | Delivers the report to you via iMessage. |
+
 ## Get started
 
 1. Install Scriptable on an iPhone with Shortcuts, Weather, Calendar and iMessage set up.
