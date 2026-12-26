@@ -12,6 +12,8 @@ Create a shortcut named **Morning Report** on the iPhone. The seven actions belo
 
 Both weather actions may label their output *Weather Conditions*. When choosing a Magic Variable, check which action produced it. The daily properties below come from the single item in action 3.
 
+<img src="images/weather.webp" width="340" alt="Current weather and daily forecast actions, followed by First Item and the first weather dictionary fields">
+
 ## 4. Build the Dictionary
 
 Add **Dictionary**. For each row, tap **Add New Item → Text**, enter the exact key, insert the indicated action's Magic Variable in the value field and tap the variable to select its property. Keep the units supplied by Weather.
@@ -53,6 +55,8 @@ Add Scriptable's **Run Script** action. Select **saved script** and choose **Dai
 
 6. Add **Text**. Insert only **Script Result** from action 5. Leave out any extra text or quotation marks.
 7. Add **Send Message**. Select the yellow **Text** result from action 6 as the message body. Choose your own iMessage-enabled number or email address. Expand the action and turn **Show Compose Sheet** off.
+
+<img src="images/delivery.webp" width="340" alt="Remaining dictionary fields, Daily Report, Script Result in Text, and Send Message with the recipient blurred">
 
 ## Test before scheduling
 
