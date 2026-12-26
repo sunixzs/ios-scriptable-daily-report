@@ -54,3 +54,7 @@ An arrow marks a timed event crossing a day boundary. `↤ 06:00` means it began
 ## Privacy
 
 The script makes no network requests and requires no API key. Apple Weather may use location and network services. Messages sends the report to the recipient configured in Shortcuts. Event titles can contain sensitive details and may appear in notifications or on synced devices. Check the recipient before enabling automation.
+
+## License
+
+Daily Report is available under the [MIT License](LICENSE).
