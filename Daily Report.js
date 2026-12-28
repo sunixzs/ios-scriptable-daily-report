@@ -1,3 +1,16 @@
+/**
+ * iOS Scriptable Daily Report
+ *
+ * Generates a personalized daily report using
+ * Scriptable and Apple Shortcuts.
+ *
+ * @author  sunixzs
+ * @license MIT
+ * @see     https://github.com/sunixzs/ios-scriptable-daily-report
+ *
+ * Copyright (c) 2026 sunixzs
+ */
+
 // Daily Report v0.2 • Scriptable for iOS
 // Shortcuts supplies Apple Weather and sends the returned text.
 const settings = {
